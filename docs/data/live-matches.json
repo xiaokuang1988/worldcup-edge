@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:55:42.408Z",
+  "generatedAt": "2026-12-20T15:00:02.836Z",
   "sourcePolicy": "Fact-first snapshot from the user-provided kt.xiaodianhuo.com page. It stores visible match numbers, teams, kickoff times, hda odds, and handicap odds. It is not a direct official API and must not be treated as guaranteed realtime.",
   "ktSourceUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
   "retrievalMethod": "local Chrome rendered DOM",
@@ -27,1203 +27,6 @@
     "halfFull": true
   },
   "upcoming": [
-    {
-      "id": "kt-7002",
-      "matchNo": "7002",
-      "homeZh": "奈梅亨",
-      "awayZh": "海牙",
-      "tournament": "荷甲",
-      "date": "当前竞彩",
-      "time": "19:15",
-      "market": "胜平负 / 让球胜平负",
-      "officialStatus": "kt 当前页快照",
-      "officialUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
-      "prediction": {
-        "score": "1-0",
-        "topScores": [
-          {
-            "score": "1-0",
-            "odds": null,
-            "probability": 24
-          },
-          {
-            "score": "2-1",
-            "odds": null,
-            "probability": 20
-          },
-          {
-            "score": "2-0",
-            "odds": null,
-            "probability": 16
-          },
-          {
-            "score": "1-1",
-            "odds": null,
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "odds": null,
-            "probability": 8
-          }
-        ],
-        "resultLean": "主胜",
-        "totalLabel": "总进球 1-3 球倾向",
-        "decision": "WATCH",
-        "confidence": 74,
-        "metrics": {
-          "official": 76,
-          "attack": 78,
-          "defense": 69,
-          "volatility": 77
-        },
-        "reasons": [
-          "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
-          "胜平负赔率显示主胜方向相对更强；这是赔率结构事实，不等于赛果保证。",
-          "让球胜平负盘口为 -1，需要按 90 分钟赛果结算。"
-        ],
-        "marketOdds": {
-          "matchNo": "7002",
-          "source": "kt.xiaodianhuo.com rendered page",
-          "kickoff": "荷甲 19:15",
-          "hda": {
-            "home": 1.32,
-            "draw": 4.75,
-            "away": 5.85
-          },
-          "handicap": {
-            "line": "-1",
-            "home": 1.98,
-            "draw": 3.8,
-            "away": 2.7
-          },
-          "impliedProbabilities": {
-            "主胜": 66.5,
-            "平": 18.5,
-            "客胜": 15
-          },
-          "scoreOdds": {
-            "1:0": 11,
-            "2:0": 9.5,
-            "2:1": 7.25,
-            "3:0": 10.5,
-            "3:1": 8.75,
-            "3:2": 13,
-            "4:0": 17,
-            "4:1": 14,
-            "4:2": 24,
-            "5:0": 35,
-            "5:1": 30,
-            "5:2": 45,
-            "胜其他": 13,
-            "0:0": 29,
-            "1:1": 9.5,
-            "2:2": 11.5,
-            "3:3": 33,
-            "平其他": 125,
-            "0:1": 24,
-            "0:2": 38,
-            "1:2": 16,
-            "0:3": 90,
-            "1:3": 45,
-            "2:3": 30,
-            "0:4": 250,
-            "1:4": 125,
-            "2:4": 100,
-            "0:5": 600,
-            "1:5": 300,
-            "2:5": 300,
-            "负其他": 75
-          },
-          "totalGoals": {
-            "0球": 29,
-            "1球": 9.5,
-            "2球": 5.2,
-            "3球": 3.6,
-            "4球": 4.1,
-            "5球": 5.65,
-            "6球": 8.5,
-            "7+": 9.4
-          },
-          "halfFull": {
-            "胜/胜": 1.9,
-            "胜/平": 17,
-            "胜/负": 36,
-            "平/胜": 4.2,
-            "平/平": 8.75,
-            "平/负": 14,
-            "负/胜": 19,
-            "负/平": 17,
-            "负/负": 9.5
-          },
-          "moreMarketsStatus": "available"
-        }
-      }
-    },
-    {
-      "id": "kt-7003",
-      "matchNo": "7003",
-      "homeZh": "佛罗伦萨",
-      "awayZh": "博洛尼亚",
-      "tournament": "意甲",
-      "date": "当前竞彩",
-      "time": "19:30",
-      "market": "胜平负 / 让球胜平负",
-      "officialStatus": "kt 当前页快照",
-      "officialUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
-      "prediction": {
-        "score": "1-0",
-        "topScores": [
-          {
-            "score": "1-0",
-            "odds": null,
-            "probability": 24
-          },
-          {
-            "score": "2-1",
-            "odds": null,
-            "probability": 20
-          },
-          {
-            "score": "2-0",
-            "odds": null,
-            "probability": 16
-          },
-          {
-            "score": "1-1",
-            "odds": null,
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "odds": null,
-            "probability": 8
-          }
-        ],
-        "resultLean": "主胜",
-        "totalLabel": "总进球 1-3 球倾向",
-        "decision": "PASS",
-        "confidence": 67,
-        "metrics": {
-          "official": 76,
-          "attack": 77,
-          "defense": 70,
-          "volatility": 52
-        },
-        "reasons": [
-          "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
-          "胜平负赔率显示主胜方向相对更强；这是赔率结构事实，不等于赛果保证。",
-          "让球胜平负盘口为 -1，需要按 90 分钟赛果结算。"
-        ],
-        "marketOdds": {
-          "matchNo": "7003",
-          "source": "kt.xiaodianhuo.com rendered page",
-          "kickoff": "意甲 19:30",
-          "hda": {
-            "home": 2.01,
-            "draw": 3.2,
-            "away": 3.05
-          },
-          "handicap": {
-            "line": "-1",
-            "home": 4.4,
-            "draw": 3.54,
-            "away": 1.59
-          },
-          "impliedProbabilities": {
-            "主胜": 43.7,
-            "平": 27.5,
-            "客胜": 28.8
-          },
-          "scoreOdds": {
-            "1:0": 6.7,
-            "2:0": 9,
-            "2:1": 7,
-            "3:0": 18,
-            "3:1": 15,
-            "3:2": 24,
-            "4:0": 50,
-            "4:1": 50,
-            "4:2": 75,
-            "5:0": 150,
-            "5:1": 150,
-            "5:2": 200,
-            "胜其他": 75,
-            "0:0": 12,
-            "1:1": 5.75,
-            "2:2": 11,
-            "3:3": 60,
-            "平其他": 400,
-            "0:1": 9,
-            "0:2": 14,
-            "1:2": 9,
-            "0:3": 35,
-            "1:3": 26,
-            "2:3": 30,
-            "0:4": 100,
-            "1:4": 90,
-            "2:4": 100,
-            "0:5": 500,
-            "1:5": 350,
-            "2:5": 500,
-            "负其他": 120
-          },
-          "totalGoals": {
-            "0球": 12,
-            "1球": 5,
-            "2球": 3.25,
-            "3球": 3.45,
-            "4球": 5.5,
-            "5球": 10,
-            "6球": 18,
-            "7+": 28
-          },
-          "halfFull": {
-            "胜/胜": 3.25,
-            "胜/平": 14,
-            "胜/负": 28,
-            "平/胜": 5.25,
-            "平/平": 5.4,
-            "平/负": 7,
-            "负/胜": 22,
-            "负/平": 14,
-            "负/负": 4.9
-          },
-          "moreMarketsStatus": "available"
-        }
-      }
-    },
-    {
-      "id": "kt-7004",
-      "matchNo": "7004",
-      "homeZh": "巴列卡诺",
-      "awayZh": "马拉加",
-      "tournament": "西甲",
-      "date": "当前竞彩",
-      "time": "21:00",
-      "market": "胜平负 / 让球胜平负",
-      "officialStatus": "kt 当前页快照",
-      "officialUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
-      "prediction": {
-        "score": "1-0",
-        "topScores": [
-          {
-            "score": "1-0",
-            "odds": null,
-            "probability": 24
-          },
-          {
-            "score": "2-1",
-            "odds": null,
-            "probability": 20
-          },
-          {
-            "score": "2-0",
-            "odds": null,
-            "probability": 16
-          },
-          {
-            "score": "1-1",
-            "odds": null,
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "odds": null,
-            "probability": 8
-          }
-        ],
-        "resultLean": "主胜",
-        "totalLabel": "总进球 1-3 球倾向",
-        "decision": "WATCH",
-        "confidence": 74,
-        "metrics": {
-          "official": 76,
-          "attack": 78,
-          "defense": 69,
-          "volatility": 76
-        },
-        "reasons": [
-          "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
-          "胜平负赔率显示主胜方向相对更强；这是赔率结构事实，不等于赛果保证。",
-          "让球胜平负盘口为 -1，需要按 90 分钟赛果结算。"
-        ],
-        "marketOdds": {
-          "matchNo": "7004",
-          "source": "kt.xiaodianhuo.com rendered page",
-          "kickoff": "西甲 21:00",
-          "hda": {
-            "home": 1.36,
-            "draw": 4.3,
-            "away": 5.85
-          },
-          "handicap": {
-            "line": "-1",
-            "home": 2.23,
-            "draw": 3.3,
-            "away": 2.58
-          },
-          "impliedProbabilities": {
-            "主胜": 64.6,
-            "平": 20.4,
-            "客胜": 15
-          },
-          "scoreOdds": {
-            "1:0": 7,
-            "2:0": 7,
-            "2:1": 6.5,
-            "3:0": 10,
-            "3:1": 10.5,
-            "3:2": 18,
-            "4:0": 19,
-            "4:1": 20,
-            "4:2": 40,
-            "5:0": 50,
-            "5:1": 50,
-            "5:2": 90,
-            "胜其他": 26,
-            "0:0": 17,
-            "1:1": 7.25,
-            "2:2": 12.5,
-            "3:3": 50,
-            "平其他": 250,
-            "0:1": 16,
-            "0:2": 30,
-            "1:2": 14,
-            "0:3": 90,
-            "1:3": 50,
-            "2:3": 45,
-            "0:4": 300,
-            "1:4": 150,
-            "2:4": 150,
-            "0:5": 600,
-            "1:5": 400,
-            "2:5": 400,
-            "负其他": 150
-          },
-          "totalGoals": {
-            "0球": 17,
-            "1球": 6,
-            "2球": 3.7,
-            "3球": 3.3,
-            "4球": 4.7,
-            "5球": 8,
-            "6球": 15,
-            "7+": 20
-          },
-          "halfFull": {
-            "胜/胜": 2.05,
-            "胜/平": 17,
-            "胜/负": 35,
-            "平/胜": 4.05,
-            "平/平": 6.8,
-            "平/负": 13,
-            "负/胜": 21,
-            "负/平": 17,
-            "负/负": 9.8
-          },
-          "moreMarketsStatus": "available"
-        }
-      }
-    },
-    {
-      "id": "kt-7005",
-      "matchNo": "7005",
-      "homeZh": "里昂",
-      "awayZh": "南锡",
-      "tournament": "法国杯",
-      "date": "当前竞彩",
-      "time": "21:45",
-      "market": "胜平负 / 让球胜平负",
-      "officialStatus": "kt 当前页快照",
-      "officialUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
-      "prediction": {
-        "score": "1-0",
-        "topScores": [
-          {
-            "score": "1-0",
-            "odds": null,
-            "probability": 24
-          },
-          {
-            "score": "2-1",
-            "odds": null,
-            "probability": 20
-          },
-          {
-            "score": "2-0",
-            "odds": null,
-            "probability": 16
-          },
-          {
-            "score": "1-1",
-            "odds": null,
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "odds": null,
-            "probability": 8
-          }
-        ],
-        "resultLean": "主胜",
-        "totalLabel": "总进球 1-3 球倾向",
-        "decision": "WATCH",
-        "confidence": 81,
-        "metrics": {
-          "official": 76,
-          "attack": 80,
-          "defense": 68,
-          "volatility": 89
-        },
-        "reasons": [
-          "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
-          "胜平负赔率显示主胜方向相对更强；这是赔率结构事实，不等于赛果保证。",
-          "让球胜平负盘口为 -1，需要按 90 分钟赛果结算。"
-        ],
-        "marketOdds": {
-          "matchNo": "7005",
-          "source": "kt.xiaodianhuo.com rendered page",
-          "kickoff": "法国杯 21:45",
-          "hda": {
-            "home": 1.25,
-            "draw": 4.85,
-            "away": 7.5
-          },
-          "handicap": {
-            "line": "-1",
-            "home": 1.84,
-            "draw": 3.65,
-            "away": 3.12
-          },
-          "impliedProbabilities": {
-            "主胜": 70.2,
-            "平": 18.1,
-            "客胜": 11.7
-          },
-          "scoreOdds": {
-            "1:0": 6.7,
-            "2:0": 6,
-            "2:1": 6.5,
-            "3:0": 8,
-            "3:1": 9,
-            "3:2": 22,
-            "4:0": 14,
-            "4:1": 17,
-            "4:2": 38,
-            "5:0": 35,
-            "5:1": 38,
-            "5:2": 90,
-            "胜其他": 21,
-            "0:0": 16,
-            "1:1": 8.25,
-            "2:2": 17,
-            "3:3": 70,
-            "平其他": 450,
-            "0:1": 19,
-            "0:2": 50,
-            "1:2": 19,
-            "0:3": 150,
-            "1:3": 70,
-            "2:3": 60,
-            "0:4": 500,
-            "1:4": 300,
-            "2:4": 250,
-            "0:5": 1000,
-            "1:5": 800,
-            "2:5": 800,
-            "负其他": 300
-          },
-          "totalGoals": {
-            "0球": 16,
-            "1球": 6,
-            "2球": 4,
-            "3球": 3.35,
-            "4球": 4.5,
-            "5球": 7.8,
-            "6球": 13.5,
-            "7+": 19
-          },
-          "halfFull": {
-            "胜/胜": 1.75,
-            "胜/平": 20,
-            "胜/负": 60,
-            "平/胜": 3.9,
-            "平/平": 7.5,
-            "平/负": 17,
-            "负/胜": 23,
-            "负/平": 20,
-            "负/负": 13.5
-          },
-          "moreMarketsStatus": "available"
-        }
-      }
-    },
-    {
-      "id": "kt-7006",
-      "matchNo": "7006",
-      "homeZh": "桑德兰",
-      "awayZh": "水晶宫",
-      "tournament": "英超",
-      "date": "当前竞彩",
-      "time": "22:00",
-      "market": "胜平负 / 让球胜平负",
-      "officialStatus": "kt 当前页快照",
-      "officialUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
-      "prediction": {
-        "score": "1-0",
-        "topScores": [
-          {
-            "score": "1-0",
-            "odds": null,
-            "probability": 24
-          },
-          {
-            "score": "2-1",
-            "odds": null,
-            "probability": 20
-          },
-          {
-            "score": "2-0",
-            "odds": null,
-            "probability": 16
-          },
-          {
-            "score": "1-1",
-            "odds": null,
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "odds": null,
-            "probability": 8
-          }
-        ],
-        "resultLean": "主胜",
-        "totalLabel": "总进球 1-3 球倾向",
-        "decision": "PASS",
-        "confidence": 65,
-        "metrics": {
-          "official": 76,
-          "attack": 77,
-          "defense": 70,
-          "volatility": 49
-        },
-        "reasons": [
-          "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
-          "胜平负赔率显示主胜方向相对更强；这是赔率结构事实，不等于赛果保证。",
-          "让球胜平负盘口为 -1，需要按 90 分钟赛果结算。"
-        ],
-        "marketOdds": {
-          "matchNo": "7006",
-          "source": "kt.xiaodianhuo.com rendered page",
-          "kickoff": "英超 22:00",
-          "hda": {
-            "home": 2.25,
-            "draw": 2.9,
-            "away": 2.86
-          },
-          "handicap": {
-            "line": "-1",
-            "home": 5.15,
-            "draw": 3.85,
-            "away": 1.46
-          },
-          "impliedProbabilities": {
-            "主胜": 39,
-            "平": 30.3,
-            "客胜": 30.7
-          },
-          "scoreOdds": {
-            "1:0": 7.5,
-            "2:0": 10.5,
-            "2:1": 7.25,
-            "3:0": 22,
-            "3:1": 17,
-            "3:2": 25,
-            "4:0": 60,
-            "4:1": 45,
-            "4:2": 75,
-            "5:0": 200,
-            "5:1": 150,
-            "5:2": 300,
-            "胜其他": 90,
-            "0:0": 10.5,
-            "1:1": 5.25,
-            "2:2": 11.5,
-            "3:3": 60,
-            "平其他": 500,
-            "0:1": 8,
-            "0:2": 13,
-            "1:2": 8.5,
-            "0:3": 30,
-            "1:3": 24,
-            "2:3": 30,
-            "0:4": 100,
-            "1:4": 75,
-            "2:4": 100,
-            "0:5": 400,
-            "1:5": 300,
-            "2:5": 400,
-            "负其他": 120
-          },
-          "totalGoals": {
-            "0球": 10.5,
-            "1球": 4.5,
-            "2球": 3.2,
-            "3球": 3.6,
-            "4球": 5.8,
-            "5球": 11,
-            "6球": 20,
-            "7+": 30
-          },
-          "halfFull": {
-            "胜/胜": 3.75,
-            "胜/平": 13.5,
-            "胜/负": 28,
-            "平/胜": 5.2,
-            "平/平": 4.4,
-            "平/负": 6.8,
-            "负/胜": 25,
-            "负/平": 13.5,
-            "负/负": 5.1
-          },
-          "moreMarketsStatus": "available"
-        }
-      }
-    },
-    {
-      "id": "kt-7007",
-      "matchNo": "7007",
-      "homeZh": "诺丁汉",
-      "awayZh": "埃弗顿",
-      "tournament": "英超",
-      "date": "当前竞彩",
-      "time": "22:00",
-      "market": "胜平负 / 让球胜平负",
-      "officialStatus": "kt 当前页快照",
-      "officialUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
-      "prediction": {
-        "score": "1-0",
-        "topScores": [
-          {
-            "score": "1-0",
-            "odds": null,
-            "probability": 24
-          },
-          {
-            "score": "2-1",
-            "odds": null,
-            "probability": 20
-          },
-          {
-            "score": "2-0",
-            "odds": null,
-            "probability": 16
-          },
-          {
-            "score": "1-1",
-            "odds": null,
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "odds": null,
-            "probability": 8
-          }
-        ],
-        "resultLean": "主胜",
-        "totalLabel": "总进球 1-3 球倾向",
-        "decision": "PASS",
-        "confidence": 67,
-        "metrics": {
-          "official": 76,
-          "attack": 77,
-          "defense": 70,
-          "volatility": 54
-        },
-        "reasons": [
-          "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
-          "胜平负赔率显示主胜方向相对更强；这是赔率结构事实，不等于赛果保证。",
-          "让球胜平负盘口为 -1，需要按 90 分钟赛果结算。"
-        ],
-        "marketOdds": {
-          "matchNo": "7007",
-          "source": "kt.xiaodianhuo.com rendered page",
-          "kickoff": "英超 22:00",
-          "hda": {
-            "home": 2,
-            "draw": 3.02,
-            "away": 3.25
-          },
-          "handicap": {
-            "line": "-1",
-            "home": 4.15,
-            "draw": 3.65,
-            "away": 1.6
-          },
-          "impliedProbabilities": {
-            "主胜": 43.9,
-            "平": 29.1,
-            "客胜": 27
-          },
-          "scoreOdds": {
-            "1:0": 6.35,
-            "2:0": 8.5,
-            "2:1": 7,
-            "3:0": 17,
-            "3:1": 15,
-            "3:2": 28,
-            "4:0": 55,
-            "4:1": 55,
-            "4:2": 90,
-            "5:0": 150,
-            "5:1": 175,
-            "5:2": 300,
-            "胜其他": 90,
-            "0:0": 9.5,
-            "1:1": 5.3,
-            "2:2": 11.5,
-            "3:3": 70,
-            "平其他": 400,
-            "0:1": 8.75,
-            "0:2": 15,
-            "1:2": 9.5,
-            "0:3": 40,
-            "1:3": 28,
-            "2:3": 40,
-            "0:4": 120,
-            "1:4": 125,
-            "2:4": 150,
-            "0:5": 400,
-            "1:5": 400,
-            "2:5": 450,
-            "负其他": 175
-          },
-          "totalGoals": {
-            "0球": 9.5,
-            "1球": 4.35,
-            "2球": 3.1,
-            "3球": 3.65,
-            "4球": 5.9,
-            "5球": 12.5,
-            "6球": 22,
-            "7+": 36
-          },
-          "halfFull": {
-            "胜/胜": 3.15,
-            "胜/平": 14,
-            "胜/负": 33,
-            "平/胜": 4.85,
-            "平/平": 4.7,
-            "平/负": 7.45,
-            "负/胜": 26,
-            "负/平": 14,
-            "负/负": 5.8
-          },
-          "moreMarketsStatus": "available"
-        }
-      }
-    },
-    {
-      "id": "kt-7008",
-      "matchNo": "7008",
-      "homeZh": "威尼斯",
-      "awayZh": "蒙扎",
-      "tournament": "意甲",
-      "date": "当前竞彩",
-      "time": "22:00",
-      "market": "胜平负 / 让球胜平负",
-      "officialStatus": "kt 当前页快照",
-      "officialUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
-      "prediction": {
-        "score": "1-0",
-        "topScores": [
-          {
-            "score": "1-0",
-            "odds": null,
-            "probability": 24
-          },
-          {
-            "score": "2-1",
-            "odds": null,
-            "probability": 20
-          },
-          {
-            "score": "2-0",
-            "odds": null,
-            "probability": 16
-          },
-          {
-            "score": "1-1",
-            "odds": null,
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "odds": null,
-            "probability": 8
-          }
-        ],
-        "resultLean": "主胜",
-        "totalLabel": "总进球 1-3 球倾向",
-        "decision": "PASS",
-        "confidence": 67,
-        "metrics": {
-          "official": 76,
-          "attack": 77,
-          "defense": 70,
-          "volatility": 52
-        },
-        "reasons": [
-          "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
-          "胜平负赔率显示主胜方向相对更强；这是赔率结构事实，不等于赛果保证。",
-          "让球胜平负盘口为 -1，需要按 90 分钟赛果结算。"
-        ],
-        "marketOdds": {
-          "matchNo": "7008",
-          "source": "kt.xiaodianhuo.com rendered page",
-          "kickoff": "意甲 22:00",
-          "hda": {
-            "home": 2.01,
-            "draw": 3.25,
-            "away": 3
-          },
-          "handicap": {
-            "line": "-1",
-            "home": 4.3,
-            "draw": 3.7,
-            "away": 1.57
-          },
-          "impliedProbabilities": {
-            "主胜": 43.7,
-            "平": 27,
-            "客胜": 29.3
-          },
-          "scoreOdds": {
-            "1:0": 7.75,
-            "2:0": 10,
-            "2:1": 7,
-            "3:0": 18,
-            "3:1": 14.5,
-            "3:2": 21,
-            "4:0": 50,
-            "4:1": 35,
-            "4:2": 60,
-            "5:0": 150,
-            "5:1": 100,
-            "5:2": 150,
-            "胜其他": 55,
-            "0:0": 13,
-            "1:1": 5.9,
-            "2:2": 11,
-            "3:3": 45,
-            "平其他": 300,
-            "0:1": 9.5,
-            "0:2": 15,
-            "1:2": 9,
-            "0:3": 40,
-            "1:3": 24,
-            "2:3": 26,
-            "0:4": 90,
-            "1:4": 70,
-            "2:4": 90,
-            "0:5": 400,
-            "1:5": 300,
-            "2:5": 300,
-            "负其他": 85
-          },
-          "totalGoals": {
-            "0球": 13,
-            "1球": 5.15,
-            "2球": 3.6,
-            "3球": 3.45,
-            "4球": 5,
-            "5球": 9,
-            "6球": 16,
-            "7+": 24
-          },
-          "halfFull": {
-            "胜/胜": 3.3,
-            "胜/平": 13,
-            "胜/负": 24,
-            "平/胜": 5.3,
-            "平/平": 5.8,
-            "平/负": 7.25,
-            "负/胜": 22,
-            "负/平": 13,
-            "负/负": 4.75
-          },
-          "moreMarketsStatus": "available"
-        }
-      }
-    },
-    {
-      "id": "kt-7009",
-      "matchNo": "7009",
-      "homeZh": "都灵",
-      "awayZh": "卡利亚里",
-      "tournament": "意甲",
-      "date": "当前竞彩",
-      "time": "22:00",
-      "market": "胜平负 / 让球胜平负",
-      "officialStatus": "kt 当前页快照",
-      "officialUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
-      "prediction": {
-        "score": "1-0",
-        "topScores": [
-          {
-            "score": "1-0",
-            "odds": null,
-            "probability": 24
-          },
-          {
-            "score": "2-1",
-            "odds": null,
-            "probability": 20
-          },
-          {
-            "score": "2-0",
-            "odds": null,
-            "probability": 16
-          },
-          {
-            "score": "1-1",
-            "odds": null,
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "odds": null,
-            "probability": 8
-          }
-        ],
-        "resultLean": "主胜",
-        "totalLabel": "总进球 1-3 球倾向",
-        "decision": "WATCH",
-        "confidence": 69,
-        "metrics": {
-          "official": 76,
-          "attack": 78,
-          "defense": 70,
-          "volatility": 57
-        },
-        "reasons": [
-          "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
-          "胜平负赔率显示主胜方向相对更强；这是赔率结构事实，不等于赛果保证。",
-          "让球胜平负盘口为 -1，需要按 90 分钟赛果结算。"
-        ],
-        "marketOdds": {
-          "matchNo": "7009",
-          "source": "kt.xiaodianhuo.com rendered page",
-          "kickoff": "意甲 22:00",
-          "hda": {
-            "home": 1.87,
-            "draw": 3.05,
-            "away": 3.61
-          },
-          "handicap": {
-            "line": "-1",
-            "home": 4.05,
-            "draw": 3.3,
-            "away": 1.7
-          },
-          "impliedProbabilities": {
-            "主胜": 46.9,
-            "平": 28.8,
-            "客胜": 24.3
-          },
-          "scoreOdds": {
-            "1:0": 6,
-            "2:0": 7.5,
-            "2:1": 7,
-            "3:0": 14,
-            "3:1": 14,
-            "3:2": 26,
-            "4:0": 35,
-            "4:1": 35,
-            "4:2": 75,
-            "5:0": 100,
-            "5:1": 100,
-            "5:2": 200,
-            "胜其他": 75,
-            "0:0": 10.5,
-            "1:1": 5.7,
-            "2:2": 13,
-            "3:3": 70,
-            "平其他": 500,
-            "0:1": 9,
-            "0:2": 17,
-            "1:2": 10.5,
-            "0:3": 50,
-            "1:3": 35,
-            "2:3": 40,
-            "0:4": 250,
-            "1:4": 175,
-            "2:4": 200,
-            "0:5": 650,
-            "1:5": 550,
-            "2:5": 550,
-            "负其他": 250
-          },
-          "totalGoals": {
-            "0球": 10.5,
-            "1球": 4.6,
-            "2球": 3,
-            "3球": 3.45,
-            "4球": 6,
-            "5球": 12.5,
-            "6球": 23,
-            "7+": 35
-          },
-          "halfFull": {
-            "胜/胜": 3.4,
-            "胜/平": 15,
-            "胜/负": 33,
-            "平/胜": 4.1,
-            "平/平": 4.3,
-            "平/负": 8,
-            "负/胜": 24,
-            "负/平": 15,
-            "负/负": 6.5
-          },
-          "moreMarketsStatus": "available"
-        }
-      }
-    },
-    {
-      "id": "kt-7010",
-      "matchNo": "7010",
-      "homeZh": "弗赖堡",
-      "awayZh": "斯图加特",
-      "tournament": "德甲",
-      "date": "当前竞彩",
-      "time": "22:30",
-      "market": "胜平负 / 让球胜平负",
-      "officialStatus": "kt 当前页快照",
-      "officialUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
-      "prediction": {
-        "score": "1-0",
-        "topScores": [
-          {
-            "score": "1-0",
-            "odds": null,
-            "probability": 24
-          },
-          {
-            "score": "2-1",
-            "odds": null,
-            "probability": 20
-          },
-          {
-            "score": "2-0",
-            "odds": null,
-            "probability": 16
-          },
-          {
-            "score": "1-1",
-            "odds": null,
-            "probability": 12
-          },
-          {
-            "score": "0-0",
-            "odds": null,
-            "probability": 8
-          }
-        ],
-        "resultLean": "主胜",
-        "totalLabel": "总进球 1-3 球倾向",
-        "decision": "WATCH",
-        "confidence": 70,
-        "metrics": {
-          "official": 76,
-          "attack": 78,
-          "defense": 69,
-          "volatility": 58
-        },
-        "reasons": [
-          "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
-          "胜平负赔率显示主胜方向相对更强；这是赔率结构事实，不等于赛果保证。",
-          "让球胜平负盘口为 -1，需要按 90 分钟赛果结算。"
-        ],
-        "marketOdds": {
-          "matchNo": "7010",
-          "source": "kt.xiaodianhuo.com rendered page",
-          "kickoff": "德甲 22:30",
-          "hda": {
-            "home": 1.7,
-            "draw": 3.75,
-            "away": 3.52
-          },
-          "handicap": {
-            "line": "-1",
-            "home": 3.15,
-            "draw": 3.6,
-            "away": 1.84
-          },
-          "impliedProbabilities": {
-            "主胜": 51.6,
-            "平": 23.4,
-            "客胜": 24.9
-          },
-          "scoreOdds": {
-            "1:0": 10.5,
-            "2:0": 10.5,
-            "2:1": 7,
-            "3:0": 17,
-            "3:1": 11,
-            "3:2": 15,
-            "4:0": 35,
-            "4:1": 23,
-            "4:2": 31,
-            "5:0": 100,
-            "5:1": 60,
-            "5:2": 70,
-            "胜其他": 25,
-            "0:0": 18,
-            "1:1": 7.25,
-            "2:2": 10,
-            "3:3": 30,
-            "平其他": 150,
-            "0:1": 16,
-            "0:2": 22,
-            "1:2": 10.5,
-            "0:3": 50,
-            "1:3": 21,
-            "2:3": 22,
-            "0:4": 100,
-            "1:4": 58,
-            "2:4": 65,
-            "0:5": 350,
-            "1:5": 175,
-            "2:5": 175,
-            "负其他": 55
-          },
-          "totalGoals": {
-            "0球": 18,
-            "1球": 6.9,
-            "2球": 4.15,
-            "3球": 3.55,
-            "4球": 4.3,
-            "5球": 7.35,
-            "6球": 11,
-            "7+": 14
-          },
-          "halfFull": {
-            "胜/胜": 2.8,
-            "胜/平": 13,
-            "胜/负": 26,
-            "平/胜": 4.9,
-            "平/平": 7,
-            "平/负": 8,
-            "负/胜": 18,
-            "负/平": 13,
-            "负/负": 5.65
-          },
-          "moreMarketsStatus": "available"
-        }
-      }
-    },
     {
       "id": "kt-7011",
       "matchNo": "7011",
@@ -1272,7 +75,7 @@
           "official": 76,
           "attack": 78,
           "defense": 69,
-          "volatility": 60
+          "volatility": 61
         },
         "reasons": [
           "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
@@ -1284,28 +87,28 @@
           "source": "kt.xiaodianhuo.com rendered page",
           "kickoff": "西甲 23:00",
           "hda": {
-            "home": 3.85,
-            "draw": 3.43,
+            "home": 3.95,
+            "draw": 3.35,
             "away": 1.7
           },
           "handicap": {
             "line": "+1",
             "home": 1.84,
-            "draw": 3.05,
-            "away": 3.75
+            "draw": 2.97,
+            "away": 3.85
           },
           "impliedProbabilities": {
-            "主胜": 22.8,
-            "平": 25.6,
+            "主胜": 22.2,
+            "平": 26.2,
             "客胜": 51.6
           },
           "scoreOdds": {
             "1:0": 10.5,
             "2:0": 19,
-            "2:1": 11,
+            "2:1": 10.5,
             "3:0": 50,
             "3:1": 33,
-            "3:2": 35,
+            "3:2": 40,
             "4:0": 150,
             "4:1": 100,
             "4:2": 150,
@@ -1315,16 +118,16 @@
             "胜其他": 200,
             "0:0": 10,
             "1:1": 5.75,
-            "2:2": 12.5,
+            "2:2": 13,
             "3:3": 60,
             "平其他": 350,
-            "0:1": 6.3,
+            "0:1": 6.35,
             "0:2": 7.75,
-            "1:2": 6.5,
+            "1:2": 6,
             "0:3": 14,
-            "1:3": 14,
+            "1:3": 15,
             "2:3": 25,
-            "0:4": 40,
+            "0:4": 45,
             "1:4": 35,
             "2:4": 70,
             "0:5": 100,
@@ -1335,23 +138,23 @@
           "totalGoals": {
             "0球": 10,
             "1球": 4.3,
-            "2球": 3.2,
-            "3球": 3,
-            "4球": 6.5,
-            "5球": 14,
-            "6球": 30,
-            "7+": 60
+            "2球": 3.35,
+            "3球": 3.1,
+            "4球": 7,
+            "5球": 13,
+            "6球": 20,
+            "7+": 35
           },
           "halfFull": {
-            "胜/胜": 6.4,
-            "胜/平": 15,
-            "胜/负": 21,
-            "平/胜": 8.25,
-            "平/平": 4.6,
-            "平/负": 4.2,
-            "负/胜": 36,
-            "负/平": 15,
-            "负/负": 3.2
+            "胜/胜": 7,
+            "胜/平": 16,
+            "胜/负": 24,
+            "平/胜": 8.75,
+            "平/平": 3.95,
+            "平/负": 3.75,
+            "负/胜": 40,
+            "负/平": 16,
+            "负/负": 3.5
           },
           "moreMarketsStatus": "available"
         }
@@ -1400,12 +203,12 @@
         "resultLean": "主胜",
         "totalLabel": "总进球 1-3 球倾向",
         "decision": "WATCH",
-        "confidence": 79,
+        "confidence": 81,
         "metrics": {
           "official": 76,
-          "attack": 79,
+          "attack": 80,
           "defense": 68,
-          "volatility": 86
+          "volatility": 89
         },
         "reasons": [
           "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
@@ -1417,74 +220,74 @@
           "source": "kt.xiaodianhuo.com rendered page",
           "kickoff": "英超 23:00",
           "hda": {
-            "home": 1.26,
-            "draw": 4.9,
-            "away": 7.05
+            "home": 1.24,
+            "draw": 5,
+            "away": 7.5
           },
           "handicap": {
             "line": "-1",
-            "home": 1.86,
-            "draw": 3.65,
-            "away": 3.05
+            "home": 1.89,
+            "draw": 3.43,
+            "away": 3.15
           },
           "impliedProbabilities": {
-            "主胜": 69.6,
-            "平": 17.9,
-            "客胜": 12.4
+            "主胜": 70.8,
+            "平": 17.5,
+            "客胜": 11.7
           },
           "scoreOdds": {
-            "1:0": 8.5,
+            "1:0": 8.75,
             "2:0": 7,
-            "2:1": 6.75,
-            "3:0": 8.5,
-            "3:1": 8.5,
+            "2:1": 7,
+            "3:0": 8.25,
+            "3:1": 8.75,
             "3:2": 17,
-            "4:0": 14,
-            "4:1": 15,
-            "4:2": 30,
+            "4:0": 13.5,
+            "4:1": 14.5,
+            "4:2": 26,
             "5:0": 30,
             "5:1": 30,
-            "5:2": 60,
+            "5:2": 50,
             "胜其他": 14.5,
-            "0:0": 23,
-            "1:1": 9.5,
-            "2:2": 15,
+            "0:0": 25,
+            "1:1": 9.8,
+            "2:2": 15.5,
             "3:3": 45,
-            "平其他": 250,
-            "0:1": 24,
-            "0:2": 50,
-            "1:2": 18,
+            "平其他": 200,
+            "0:1": 26,
+            "0:2": 55,
+            "1:2": 18.5,
             "0:3": 125,
             "1:3": 55,
             "2:3": 45,
-            "0:4": 500,
-            "1:4": 200,
-            "2:4": 175,
-            "0:5": 800,
-            "1:5": 600,
-            "2:5": 600,
-            "负其他": 125
+            "0:4": 400,
+            "1:4": 150,
+            "2:4": 110,
+            "0:5": 600,
+            "1:5": 500,
+            "2:5": 400,
+            "负其他": 90
           },
           "totalGoals": {
-            "0球": 23,
-            "1球": 7.5,
-            "2球": 4.2,
+            "0球": 25,
+            "1球": 7.75,
+            "2球": 4.3,
             "3球": 3.5,
             "4球": 4.3,
             "5球": 6.5,
-            "6球": 10.5,
-            "7+": 14
+            "6球": 10,
+            "7+": 12.5
           },
           "halfFull": {
-            "胜/胜": 1.72,
-            "胜/平": 19,
-            "胜/负": 55,
-            "平/胜": 4,
-            "平/平": 8.6,
-            "平/负": 17,
-            "负/胜": 21,
-            "负/平": 19,
-            "负/负": 13
+            "胜/胜": 1.75,
+            "胜/平": 18.5,
+            "胜/负": 40,
+            "平/胜": 4.15,
+            "平/平": 9.05,
+            "平/负": 16,
+            "负/胜": 19,
+            "负/平": 18.5,
+            "负/负": 12
           },
           "moreMarketsStatus": "available"
         }
@@ -1538,7 +341,7 @@
           "official": 76,
           "attack": 78,
           "defense": 69,
-          "volatility": 62
+          "volatility": 59
         },
         "reasons": [
           "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
@@ -1550,24 +353,24 @@
           "source": "kt.xiaodianhuo.com rendered page",
           "kickoff": "德甲 23:00",
           "hda": {
-            "home": 3.98,
-            "draw": 3.92,
-            "away": 1.58
+            "home": 3.68,
+            "draw": 4,
+            "away": 1.62
           },
           "handicap": {
             "line": "+1",
-            "home": 2.02,
+            "home": 1.95,
             "draw": 3.65,
-            "away": 2.7
+            "away": 2.84
           },
           "impliedProbabilities": {
-            "主胜": 22.1,
-            "平": 22.4,
-            "客胜": 55.6
+            "主胜": 23.9,
+            "平": 21.9,
+            "客胜": 54.2
           },
           "scoreOdds": {
-            "1:0": 17,
-            "2:0": 26,
+            "1:0": 20,
+            "2:0": 31,
             "2:1": 11,
             "3:0": 55,
             "3:1": 26,
@@ -1579,45 +382,45 @@
             "5:1": 250,
             "5:2": 250,
             "胜其他": 70,
-            "0:0": 25,
-            "1:1": 7.7,
-            "2:2": 10.5,
+            "0:0": 27,
+            "1:1": 8,
+            "2:2": 10,
             "3:3": 30,
             "平其他": 100,
             "0:1": 10.5,
             "0:2": 9.5,
-            "1:2": 6.75,
+            "1:2": 6.6,
             "0:3": 15,
-            "1:3": 10,
+            "1:3": 9.75,
             "2:3": 13,
             "0:4": 30,
             "1:4": 19,
-            "2:4": 27,
-            "0:5": 80,
-            "1:5": 50,
-            "2:5": 70,
-            "负其他": 23
+            "2:4": 26,
+            "0:5": 70,
+            "1:5": 45,
+            "2:5": 60,
+            "负其他": 21
           },
           "totalGoals": {
-            "0球": 25,
-            "1球": 8.5,
-            "2球": 4.7,
-            "3球": 3.4,
-            "4球": 4.05,
+            "0球": 27,
+            "1球": 8.75,
+            "2球": 4.8,
+            "3球": 3.5,
+            "4球": 3.95,
             "5球": 6.25,
-            "6球": 10,
-            "7+": 12
+            "6球": 9.5,
+            "7+": 11
           },
           "halfFull": {
-            "胜/胜": 6.75,
+            "胜/胜": 6.3,
             "胜/平": 14,
-            "胜/负": 18,
-            "平/胜": 9.5,
+            "胜/负": 19,
+            "平/胜": 9,
             "平/平": 7.2,
             "平/负": 4.6,
-            "负/胜": 27,
+            "负/胜": 25,
             "负/平": 14,
-            "负/负": 2.45
+            "负/负": 2.55
           },
           "moreMarketsStatus": "available"
         }
@@ -1666,12 +469,12 @@
         "resultLean": "主胜",
         "totalLabel": "总进球 1-3 球倾向",
         "decision": "PASS",
-        "confidence": 66,
+        "confidence": 65,
         "metrics": {
           "official": 76,
           "attack": 77,
           "defense": 70,
-          "volatility": 50
+          "volatility": 49
         },
         "reasons": [
           "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
@@ -1683,19 +486,19 @@
           "source": "kt.xiaodianhuo.com rendered page",
           "kickoff": "德甲 23:00",
           "hda": {
-            "home": 2.13,
-            "draw": 3.2,
+            "home": 2.23,
+            "draw": 3,
             "away": 2.8
           },
           "handicap": {
             "line": "-1",
-            "home": 4.15,
-            "draw": 4.1,
-            "away": 1.53
+            "home": 4.55,
+            "draw": 4.26,
+            "away": 1.46
           },
           "impliedProbabilities": {
-            "主胜": 41.2,
-            "平": 27.4,
+            "主胜": 39.4,
+            "平": 29.3,
             "客胜": 31.4
           },
           "scoreOdds": {
@@ -1712,9 +515,9 @@
             "5:1": 80,
             "5:2": 100,
             "胜其他": 39,
-            "0:0": 17,
+            "0:0": 15,
             "1:1": 6.5,
-            "2:2": 10.5,
+            "2:2": 11.5,
             "3:3": 35,
             "平其他": 150,
             "0:1": 13,
@@ -1732,25 +535,25 @@
             "负其他": 50
           },
           "totalGoals": {
-            "0球": 17,
-            "1球": 6.5,
+            "0球": 15,
+            "1球": 6.7,
             "2球": 4,
-            "3球": 3.45,
+            "3球": 3.55,
             "4球": 4.5,
             "5球": 7.25,
             "6球": 12,
-            "7+": 17
+            "7+": 16
           },
           "halfFull": {
-            "胜/胜": 3.45,
+            "胜/胜": 3.7,
             "胜/平": 12.5,
             "胜/负": 22,
-            "平/胜": 5.5,
-            "平/平": 5.85,
+            "平/胜": 5.4,
+            "平/平": 5.75,
             "平/负": 7,
-            "负/胜": 19,
+            "负/胜": 21,
             "负/平": 12.5,
-            "负/负": 4.75
+            "负/负": 4.4
           },
           "moreMarketsStatus": "available"
         }
@@ -1804,7 +607,7 @@
           "official": 76,
           "attack": 77,
           "defense": 70,
-          "volatility": 46
+          "volatility": 47
         },
         "reasons": [
           "已从你提供的 kt.xiaodianhuo.com 竞彩页面读取当前比赛和赔率。",
@@ -1817,72 +620,72 @@
           "kickoff": "意甲 23:00",
           "hda": {
             "home": 2.3,
-            "draw": 3.3,
-            "away": 2.49
+            "draw": 3.2,
+            "away": 2.55
           },
           "handicap": {
             "line": "+1",
-            "home": 1.38,
-            "draw": 4.55,
-            "away": 5.15
+            "home": 1.35,
+            "draw": 4.61,
+            "away": 5.5
           },
           "impliedProbabilities": {
             "主胜": 38.2,
-            "平": 26.6,
-            "客胜": 35.2
+            "平": 27.4,
+            "客胜": 34.4
           },
           "scoreOdds": {
-            "1:0": 11,
-            "2:0": 13,
+            "1:0": 12,
+            "2:0": 14,
             "2:1": 7.75,
             "3:0": 25,
             "3:1": 15,
             "3:2": 17,
             "4:0": 60,
             "4:1": 35,
-            "4:2": 45,
+            "4:2": 40,
             "5:0": 150,
             "5:1": 90,
             "5:2": 100,
-            "胜其他": 32,
-            "0:0": 23,
+            "胜其他": 30,
+            "0:0": 26,
             "1:1": 7.25,
             "2:2": 9.5,
             "3:3": 25,
-            "平其他": 90,
-            "0:1": 12,
-            "0:2": 15,
+            "平其他": 75,
+            "0:1": 13,
+            "0:2": 16,
             "1:2": 8.25,
             "0:3": 27,
             "1:3": 16,
             "2:3": 17,
             "0:4": 60,
-            "1:4": 40,
-            "2:4": 50,
-            "0:5": 200,
-            "1:5": 100,
-            "2:5": 150,
-            "负其他": 50
+            "1:4": 35,
+            "2:4": 45,
+            "0:5": 150,
+            "1:5": 90,
+            "2:5": 100,
+            "负其他": 35
           },
           "totalGoals": {
-            "0球": 23,
-            "1球": 7.5,
-            "2球": 4.3,
-            "3球": 3.4,
-            "4球": 4.2,
-            "5球": 6.7,
-            "6球": 11,
-            "7+": 14
+            "0球": 26,
+            "1球": 8.75,
+            "2球": 4.85,
+            "3球": 3.2,
+            "4球": 3.95,
+            "5球": 6.5,
+            "6球": 10.5,
+            "7+": 12.5
           },
           "halfFull": {
-            "胜/胜": 3.7,
-            "胜/平": 14,
+            "胜/胜": 3.75,
+            "胜/平": 13,
             "胜/负": 21,
             "平/胜": 6.2,
             "平/平": 6,
-            "平/负": 6.5,
+            "平/负": 6.75,
             "负/胜": 20,
-            "负/平": 14,
+            "负/平": 13,
             "负/负": 3.85
           },
           "moreMarketsStatus": "available"
