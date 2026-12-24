@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-24T09:41:29.904Z",
+  "scrapedAt": "2026-12-24T16:52:22.735Z",
   "sourceUrl": "https://kt.xiaodianhuo.com//50/jingcai/result_RasPf.html?station_id=1161761&station_uuid=776e9nbt0usl8g1626932057&channel_type=sharelink&channel_sub_type=jczq&channel_sub_id=",
   "matches": [
     {
@@ -11,15 +11,15 @@
       "awayZh": "利兹联",
       "awayRank": "5",
       "hda": {
-        "home": 2.03,
+        "home": 2,
         "draw": 3.2,
-        "away": 3
+        "away": 3.06
       },
       "handicap": {
         "line": "-1",
-        "home": 4.3,
-        "draw": 3.7,
-        "away": 1.57
+        "home": 4.25,
+        "draw": 3.58,
+        "away": 1.6
       },
       "moreMarkets": {
         "status": "available",
@@ -245,15 +245,15 @@
       "awayZh": "布伦特",
       "awayRank": "6",
       "hda": {
-        "home": 4.3,
+        "home": 4.5,
         "draw": 3.85,
-        "away": 1.55
+        "away": 1.52
       },
       "handicap": {
         "line": "+1",
-        "home": 2.1,
-        "draw": 3.5,
-        "away": 2.65
+        "home": 2.15,
+        "draw": 3.45,
+        "away": 2.6
       },
       "moreMarkets": {
         "status": "available",
@@ -401,14 +401,14 @@
       "awayZh": "曼城",
       "awayRank": "2",
       "hda": {
-        "home": 3.7,
+        "home": 3.86,
         "draw": 3.8,
-        "away": 1.65
+        "away": 1.62
       },
       "handicap": {
         "line": "+1",
-        "home": 1.92,
-        "draw": 3.75,
+        "home": 1.96,
+        "draw": 3.6,
         "away": 2.85
       },
       "moreMarkets": {
